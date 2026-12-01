@@ -1,0 +1,43 @@
+ Morbidade Hospitalar do SUS - por local de internação - Brasil
+Internações por Região/Unidade da Federação e Sexo
+Lista Morb  CID-10: Embolia e trombose arteriais
+Período:Jan/2020-Set/2026
+"Região/Unidade da Federação";"Masc";"Fem";"Total"
+"Região Norte";2492;1842;4334
+".. Rondônia";306;243;549
+".. Acre";125;110;235
+".. Amazonas";389;325;714
+".. Roraima";144;64;208
+".. Pará";1196;851;2047
+".. Amapá";26;13;39
+".. Tocantins";306;236;542
+"Região Nordeste";19913;16574;36487
+".. Maranhão";753;591;1344
+".. Piauí";1918;1665;3583
+".. Ceará";4905;3614;8519
+".. Rio Grande do Norte";1531;1305;2836
+".. Paraíba";980;957;1937
+".. Pernambuco";3893;3621;7514
+".. Alagoas";1071;882;1953
+".. Sergipe";831;765;1596
+".. Bahia";4031;3174;7205
+"Região Sudeste";44133;33918;78051
+".. Minas Gerais";12798;9555;22353
+".. Espírito Santo";1203;878;2081
+".. Rio de Janeiro";3433;3150;6583
+".. São Paulo";26699;20335;47034
+"Região Sul";25445;17478;42923
+".. Paraná";7959;6001;13960
+".. Santa Catarina";4625;3098;7723
+".. Rio Grande do Sul";12861;8379;21240
+"Região Centro-Oeste";6094;4391;10485
+".. Mato Grosso do Sul";1397;867;2264
+".. Mato Grosso";1157;912;2069
+".. Goiás";2325;1721;4046
+".. Distrito Federal";1215;891;2106
+"Total";98077;74203;172280
+ Fonte: Ministério da Saúde - Sistema de Informações Hospitalares do SUS (SIH/SUS)
+ Notas:
+ 
+ Dados referentes aos últimos seis meses, sujeitos a atualização.
+ 

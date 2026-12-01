@@ -1,0 +1,43 @@
+ Morbidade Hospitalar do SUS - por local de internação - Brasil
+Taxa mortalidade por Região/Unidade da Federação e Capítulo CID-10
+Lista Morb  CID-10: Embolia e trombose arteriais
+Período:Jan/2020-Set/2026
+"Região/Unidade da Federação";"Cap 09";"Total"
+"Região Norte";8,81;8,81
+".. Rondônia";6,74;6,74
+".. Acre";5,53;5,53
+".. Amazonas";12,46;12,46
+".. Roraima";9,62;9,62
+".. Pará";7,91;7,91
+".. Amapá";10,26;10,26
+".. Tocantins";10,52;10,52
+"Região Nordeste";7,72;7,72
+".. Maranhão";8,26;8,26
+".. Piauí";7,40;7,40
+".. Ceará";7,77;7,77
+".. Rio Grande do Norte";5,32;5,32
+".. Paraíba";6,40;6,40
+".. Pernambuco";7,83;7,83
+".. Alagoas";6,50;6,50
+".. Sergipe";9,27;9,27
+".. Bahia";8,88;8,88
+"Região Sudeste";8,21;8,21
+".. Minas Gerais";7,38;7,38
+".. Espírito Santo";8,51;8,51
+".. Rio de Janeiro";10,69;10,69
+".. São Paulo";8,25;8,25
+"Região Sul";6,75;6,75
+".. Paraná";7,79;7,79
+".. Santa Catarina";7,12;7,12
+".. Rio Grande do Sul";5,92;5,92
+"Região Centro-Oeste";8,17;8,17
+".. Mato Grosso do Sul";8,70;8,70
+".. Mato Grosso";5,65;5,65
+".. Goiás";9,22;9,22
+".. Distrito Federal";8,07;8,07
+"Total";7,75;7,75
+ Fonte: Ministério da Saúde - Sistema de Informações Hospitalares do SUS (SIH/SUS)
+ Notas:
+ 
+ Dados referentes aos últimos seis meses, sujeitos a atualização.
+ 
